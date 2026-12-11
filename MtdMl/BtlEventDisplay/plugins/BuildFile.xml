@@ -1,0 +1,14 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/MessageLogger"/>
+<use name="FWCore/ParameterSet"/>
+<use name="FWCore/Utilities"/>
+<use name="DataFormats/ForwardDetId"/>
+<use name="DataFormats/FTLRecHit"/>
+<use name="DataFormats/HepMCCandidate"/>
+<use name="SimDataFormats/CaloAnalysis"/>
+<use name="SimDataFormats/TrackingAnalysis"/>
+<use name="SimDataFormats/TrackingHit"/>
+<use name="Geometry/Records"/>
+<use name="Geometry/MTDGeometryBuilder"/>
+<use name="Geometry/MTDCommonData"/>
+<flags EDM_PLUGIN="1"/>
